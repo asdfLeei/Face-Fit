@@ -1,0 +1,34 @@
+Product ID,Product Name,Category,Price,Stock,Sales,Rating
+P001,Laptop Pro,Electronics,1299.99,45,2340,4.8
+P002,USB Cable,Electronics,15.99,500,8900,4.2
+P003,Office Chair,Furniture,299.99,78,1200,4.5
+P004,Desk Lamp,Furniture,79.99,120,3400,4.7
+P005,Mouse Pad,Accessories,25.99,300,6700,4.4
+P001,Laptop Pro,Electronics,1299.99,45,,4.8
+P006,Keyboard,Electronics,89.99,200,5600,4.6
+P007,Monitor Stand,Accessories,45.99,150,2800,4.3
+P008,Coffee Maker,Appliances,149.99,60,1800,4.5
+P009,Desk Organizer,Furniture,,95,2200,4.2
+P010,Screen Protector,Accessories,12.99,400,9800,4.7
+P011,Webcam HD,Electronics,59.99,180,4200,4.8
+P003,Office Chair,Furniture,299.99,78,1200,4.5
+P012,Phone Stand,Accessories,19.99,250,5900,4.5
+P013,Headphones,Electronics,199.99,120,3600,4.9
+P014,USB Hub,Electronics,34.99,200,4100,4.4
+P015,Desk Pad,Accessories,29.99,160,2900,4.3
+P016,Surge Protector,Accessories,39.99,300,6800,4.6
+P017,Document Holder,Furniture,22.99,140,,4.2
+P018,Pen Holder,Accessories,9.99,500,12000,4.4
+P002,USB Cable,Electronics,15.99,500,8900,4.2
+P019,Mouse Pad Extended,Accessories,49.99,180,3200,4.7
+P020,Laptop Stand,Furniture,89.99,200,4500,4.8
+P021,LED Light Strips,Electronics,59.99,220,5100,4.6
+P022,Power Bank,Electronics,79.99,250,6400,4.7
+P023,SD Card Reader,Electronics,24.99,300,7100,4.5
+P024,Cable Organizer,Accessories,16.99,320,7800,4.4
+P025,Desk Shelf,Furniture,129.99,100,2100,4.5
+P026,Wireless Charger,Electronics,49.99,180,,4.8
+P027,USB Extension,Electronics,29.99,400,9200,4.3
+P028,Desk Fan,Appliances,89.99,140,2600,4.6
+P029,Lamp Shade,Furniture,34.99,200,3800,4.4
+P030,Phone Case,Accessories,19.99,600,14200,4.7
